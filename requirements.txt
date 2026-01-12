@@ -1,0 +1,18 @@
+# Azure AI and Identity
+azure-ai-evaluation>=1.0.0
+azure-identity>=1.15.0
+azure-ai-inference>=1.0.0
+azure-ai-projects==1.1.0b3  # For cloud-based red teaming
+
+# OpenAI SDK (for Azure OpenAI integration)
+openai>=1.12.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Data handling
+pandas>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
